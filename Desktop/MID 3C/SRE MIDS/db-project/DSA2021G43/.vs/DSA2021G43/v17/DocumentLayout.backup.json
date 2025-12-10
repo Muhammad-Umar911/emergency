@@ -1,0 +1,585 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|c:\\users\\waqar\\desktop\\dsa2021g43-ambulane-management-system\\db-project\\dsa2021g43\\dsa2021g43\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\citymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\citymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\addhospitalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\addhospitalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\filehandling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\filehandling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\viewupdatestaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\viewupdatestaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\viewupdatehospitalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\viewupdatehospitalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\viewpatientdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\viewpatientdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\viewmapcallerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\viewmapcallerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\viewambulancedetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\viewambulancedetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\staffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\staffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\staffdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\staffdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\makecallcallerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\makecallcallerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\callermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\callermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\callerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\callerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\assignambulancestaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\assignambulancestaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\assignambulancestaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\assignambulancestaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\answercallstaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\answercallstaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\answercallstaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\answercallstaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\ambulancemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\ambulancemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\addstaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\addstaffform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\addhospitalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\addhospitalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\addambulanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\addambulanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\callreceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\callreceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\dsa2021g43\\viewmapcallerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC528C6-A5CB-4DA4-AE89-C1997252F1E3}|DSA2021G43\\DSA2021G43.csproj|solutionrelative:dsa2021g43\\viewmapcallerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\Form1.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\Form1.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\Form1.cs",
+              "RelativeToolTip": "DSA2021G43\\Form1.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:07:15.891Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\Program.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\Program.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\Program.cs",
+              "RelativeToolTip": "DSA2021G43\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:19:52.908Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\LoginForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\LoginForm.cs",
+              "RelativeToolTip": "DSA2021G43\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:42:16.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\LoginForm.Designer.cs",
+              "RelativeToolTip": "DSA2021G43\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:42:12.285Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CityManager.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\CityManager.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\CityManager.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\CityManager.cs",
+              "RelativeToolTip": "DSA2021G43\\CityManager.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAADIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:33:27.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\Form1.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\Form1.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\Form1.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:14:21.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginForm.resx",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\LoginForm.resx",
+              "RelativeDocumentMoniker": "DSA2021G43\\LoginForm.resx",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\LoginForm.resx",
+              "RelativeToolTip": "DSA2021G43\\LoginForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-09T18:42:10.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddHospitalForm.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AddHospitalForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AddHospitalForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AddHospitalForm.cs",
+              "RelativeToolTip": "DSA2021G43\\AddHospitalForm.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:34:06.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\LoginForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\LoginForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:22:37.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminDashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AdminDashboardForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AdminDashboardForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AdminDashboardForm.cs",
+              "RelativeToolTip": "DSA2021G43\\AdminDashboardForm.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:28:03.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FileHandling.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\FileHandling.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\FileHandling.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\FileHandling.cs",
+              "RelativeToolTip": "DSA2021G43\\FileHandling.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:33:52.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ViewUpdateStaffForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewUpdateStaffForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\ViewUpdateStaffForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewUpdateStaffForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\ViewUpdateStaffForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:24:53.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ViewUpdateHospitalForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewUpdateHospitalForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\ViewUpdateHospitalForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewUpdateHospitalForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\ViewUpdateHospitalForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:24:50.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminDashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AdminDashboardForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AdminDashboardForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AdminDashboardForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\AdminDashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:21:30.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ViewPatientDetailsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewPatientDetailsForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\ViewPatientDetailsForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewPatientDetailsForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\ViewPatientDetailsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:24:46.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ViewMapCallerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewMapCallerForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\ViewMapCallerForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewMapCallerForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\ViewMapCallerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:24:41.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ViewAmbulanceDetailsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewAmbulanceDetailsForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\ViewAmbulanceDetailsForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewAmbulanceDetailsForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\ViewAmbulanceDetailsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:24:36.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StaffDashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\StaffDashboardForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\StaffDashboardForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\StaffDashboardForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\StaffDashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:23:06.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StaffForm.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\StaffForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\StaffForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\StaffForm.cs",
+              "RelativeToolTip": "DSA2021G43\\StaffForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:28:06.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CallerManager.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\CallerManager.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\CallerManager.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\CallerManager.cs",
+              "RelativeToolTip": "DSA2021G43\\CallerManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:22:24.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MakeCallCallerForm.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\MakeCallCallerForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\MakeCallCallerForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\MakeCallCallerForm.cs",
+              "RelativeToolTip": "DSA2021G43\\MakeCallCallerForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:28:06.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CallerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\CallerForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\CallerForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\CallerForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\CallerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:22:20.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AssignAmbulanceStaffForm.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AssignAmbulanceStaffForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AssignAmbulanceStaffForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AssignAmbulanceStaffForm.cs",
+              "RelativeToolTip": "DSA2021G43\\AssignAmbulanceStaffForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:22:07.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AssignAmbulanceStaffForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AssignAmbulanceStaffForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AssignAmbulanceStaffForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AssignAmbulanceStaffForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\AssignAmbulanceStaffForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:22:02.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AnswerCallStaffForm.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AnswerCallStaffForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AnswerCallStaffForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AnswerCallStaffForm.cs",
+              "RelativeToolTip": "DSA2021G43\\AnswerCallStaffForm.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:21:54.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AmbulanceManager.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AmbulanceManager.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AmbulanceManager.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AmbulanceManager.cs",
+              "RelativeToolTip": "DSA2021G43\\AmbulanceManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:21:49.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AdminForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AdminForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\AdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:28:06.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AnswerCallStaffForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AnswerCallStaffForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AnswerCallStaffForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AnswerCallStaffForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\AnswerCallStaffForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T03:50:19.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AddHospitalForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AddHospitalForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AddHospitalForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AddHospitalForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\AddHospitalForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T03:47:59.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AddAmbulanceForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AddAmbulanceForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AddAmbulanceForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AddAmbulanceForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\AddAmbulanceForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T03:47:56.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CallReceiver.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\CallReceiver.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\CallReceiver.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\CallReceiver.cs",
+              "RelativeToolTip": "DSA2021G43\\CallReceiver.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T17:53:44.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AddStaffForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AddStaffForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AddStaffForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AddStaffForm.cs [Design]",
+              "RelativeToolTip": "DSA2021G43\\AddStaffForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T03:49:31.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "DSA2021G43\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\Properties\\Resources.resx",
+              "RelativeToolTip": "DSA2021G43\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-09T17:51:39.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\App.config",
+              "RelativeDocumentMoniker": "DSA2021G43\\App.config",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\App.config",
+              "RelativeToolTip": "DSA2021G43\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-07T12:37:18.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AdminForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\AdminForm.cs",
+              "RelativeToolTip": "DSA2021G43\\AdminForm.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAEwC0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:28:05.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ViewMapCallerForm.cs",
+              "DocumentMoniker": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewMapCallerForm.cs",
+              "RelativeDocumentMoniker": "DSA2021G43\\ViewMapCallerForm.cs",
+              "ToolTip": "C:\\Users\\waqar\\Desktop\\DSA2021G43-Ambulane-Management-System\\db-project\\DSA2021G43\\DSA2021G43\\ViewMapCallerForm.cs",
+              "RelativeToolTip": "DSA2021G43\\ViewMapCallerForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:28:06.245Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
